@@ -166,6 +166,9 @@ urlpatterns = [
 
 
 ## OUTPUT
+<img width="1736" height="860" alt="Screenshot 2026-12-02 234728" src="https://github.com/user-attachments/assets/b5a21d6d-0f7d-4db4-903f-bafd482c15c7" />
+<img width="1567" height="803" alt="Screenshot 2026-12-02 234615" src="https://github.com/user-attachments/assets/ca973ca0-3f29-4fac-9ff3-455779a6acc1" />
+
 
 
 
